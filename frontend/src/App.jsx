@@ -5,7 +5,6 @@ function App() {
   return (
     <>
       <Header />
-      <h1>Dreamy Zoner</h1>
     </>
   )
 }
