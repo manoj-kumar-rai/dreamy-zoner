@@ -1,10 +1,14 @@
-import Header from "./components/layout/Header"
+import Home from "./pages/Home";
+import Products from  "./pages/Products";
+import Footer from "./components/layout/Footer";
 
 function App() {
 
   return (
     <>
-      <Header />
+      <Home />
+      <Products />
+      <Footer />
     </>
   )
 }
