@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.sect {
+    height: 280px;
+    width: 370px;
+    padding: 5px;
+    margin: 5px;
+}
+
+.innerDesign {
+    text-align: center;
+}
+
+.prod{
+    height: 370px;
+    width: 280px;
+    padding: 5px;
+    margin: 5px;
+}
+
+.foot {
+    height: 500px;
+    background-color: black;
+    color: aliceblue;
+}
+
+.footerLogo {
+    width: 100px;
+    height: 35px;
+}
