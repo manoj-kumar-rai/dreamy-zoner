@@ -10,6 +10,7 @@ const Home = () => {
     <Hero />
     <ProductSection />
     <Footer />
+    <p>Manoj Kumar Rai</p>
 
 
     </>
